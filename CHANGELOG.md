@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs/ folder with testing guides
 
 ### Changed
+- Refreshed dev tooling: `markdownlint-cli` 0.37 → 0.50, `vitest`/`@vitest/coverage-v8` 5.1.0 → 5.1.2, `@types/node` 24 → 26; clears the high and moderate npm audit findings
 - Adopted Vitest 5.1.0 with V8 coverage (`.coverage/`, 80% thresholds) for the maintenance scripts; scripts now export their logic for testing and remain CommonJS
 - `coverage-analyzer.js` accepts Istanbul summary and raw reports, checks all four metrics and fails on empty or malformed reports
 - `wp-cli-checks.js` exits non-zero when a required file is missing or theme.json is invalid

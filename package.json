@@ -36,11 +36,11 @@
   "author": "LightSpeedWP",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "@vitest/coverage-v8": "5.1.0",
-    "markdownlint-cli": "^0.37.0",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "markdownlint-cli": "^0.50.1",
     "typescript": "^7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
